@@ -35,15 +35,14 @@ h1{font-size:clamp(2.3rem,5.8vw,4.1rem);font-weight:800;line-height:1.1;color:va
 .place{color:var(--muted);margin-bottom:2rem}
 
 /* The flyer's frame: a copper line whose corners curve inward. */
-.plaque,.plaque-in,.portrait img{
+.plaque,.plaque-in{
   --c:#0000 97%,#000;
   --m:radial-gradient(circle var(--r) at 0 0,var(--c)) 0 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 0,var(--c)) 100% 0/51% 51% no-repeat,radial-gradient(circle var(--r) at 0 100%,var(--c)) 0 100%/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 100%,var(--c)) 100% 100%/51% 51% no-repeat;
   -webkit-mask:var(--m);mask:var(--m);
 }
 .plaque{--r:22px;background:var(--copper);padding:2px}
 .plaque-in{background:var(--field);padding:2rem}
-.portrait{width:min(19rem,70vw)}
-.portrait img{display:block;width:100%;height:auto}
+.portrait{display:block;width:20rem;height:auto;border:3px solid var(--copper);border-radius:50%}
 
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-block;font:700 1rem/1.2 var(--font);color:var(--ground);background:var(--copper);border:1px solid var(--copper);padding:.85rem 1.4rem;text-decoration:none;cursor:pointer}
