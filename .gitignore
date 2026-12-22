@@ -4,3 +4,5 @@ Sassov_Ad_01.jpg
 *.env
 Thumbs.db
 desktop.ini
+_site/
+__pycache__/

@@ -1,0 +1,16 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#031401">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<script>
+  // Hebrew unless the visitor chose English. Runs before first paint so the page never flips.
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang'), s = null;
+    try { s = localStorage.getItem('lang'); } catch (e) {}
+    if ((q || s) === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">

@@ -50,14 +50,14 @@
     e.preventDefault();
     if (btn.disabled) return;
     var sum = amount();
-    if (!(sum >= 1)) { say(t('Choose or enter an amount.', 'נא לבחור או להזין סכום.')); return; }
-    if (!human) { say(t('Security check is still running. Try again in a moment.', 'בדיקת האבטחה עדיין פועלת. נסו שוב בעוד רגע.')); return; }
+    if (!(sum >= 1)) { say(t('Choose or enter an amount.', 'נא לבחור סכום או לכתבו.')); return; }
+    if (!human) { say(t('Security check is still running. Try again in a moment.', 'עדיין לא נגמרה בדיקת הבטיחות. נא לנסות שנית בעוד רגע.')); return; }
     btn.disabled = true;
-    say(t('Processing…', 'מעבד…'));
+    say(t('Processing…', 'נא להמתין…'));
 
     var card;
     try { card = await tokenize(); } catch (err) {
-      retry(t('Check your card number and CVV, then try again.', 'נא לבדוק את מספר הכרטיס וה־CVV ולנסות שוב.'));
+      retry(t('Check your card number and CVV, then try again.', 'נא לעיין במספר הכרטיס וב־CVV ולנסות שנית.'));
       return;
     }
 
@@ -84,7 +84,7 @@
     } catch (err) {
       // The charge may have gone through, so the button stays off.
       say(t('We lost the connection and cannot tell whether your donation went through. Please email info@sasov.org before trying again.',
-        'החיבור נותק ולא ניתן לדעת אם התרומה התקבלה. נא לפנות אל info@sasov.org לפני ניסיון נוסף.'));
+        'נפסק הקשר, ואין אנו יודעים אם נתקבלה הנדבה. קודם שינסה שנית יפנה נא אל info@sasov.org.'));
       return;
     }
 
@@ -92,12 +92,12 @@
     var refused = data.status === 'declined' || data.status === 'gateway_error';
     if (data.status === 'success') {
       say(t('Thank you. Your donation of $' + sum.toFixed(2) + ' was received' + ref + '.',
-        'תודה רבה. תרומתכם בסך $' + sum.toFixed(2) + ' התקבלה' + ref + '.'));
+        'יישר כח. נתקבלה הנדבה בסך $' + sum.toFixed(2) + ref + '. תזכו למצוות.'));
     } else if (data.status === 'accounting_error' || (data.refNum && !refused)) {
       say(t('Your card was charged' + ref + ', but we could not record it. Do not donate again. Please email info@sasov.org.',
-        'הכרטיס חויב' + ref + ' אך הרישום נכשל. אין לתרום שוב. נא לפנות אל info@sasov.org.'));
+        'הסכום נגבה מן הכרטיס' + ref + ', אבל לא עלה הרישום. אין לנדב שנית. נא לפנות אל info@sasov.org.'));
     } else {
-      retry(data.message || t('The donation did not go through. Please try again.', 'התרומה לא התקבלה. נא לנסות שוב.'));
+      retry(data.message || t('The donation did not go through. Please try again.', 'לא נתקבלה הנדבה. נא לנסות שנית.'));
     }
   });
 
