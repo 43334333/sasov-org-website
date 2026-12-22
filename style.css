@@ -59,14 +59,16 @@ h1{font-size:clamp(2.3rem,5.8vw,4.1rem);font-weight:800;line-height:1.1;color:va
 address{font-style:normal;font-size:1.25rem;margin-bottom:1.5rem}
 address strong{display:block}
 .split .actions{margin-bottom:2rem}
-.spot{font-size:1.25rem;font-weight:500;line-height:1.45}
+.spot{font-size:1.2rem;font-weight:500;line-height:1.45;margin:0 0 1.25rem;padding-inline-start:1.4rem}
+.spot li{margin-bottom:.5rem}
 .plaque-in>p:last-child{margin-bottom:0}
-.bio{display:grid;grid-template-columns:minmax(0,62ch) 12rem;gap:4rem}
+.bio{display:grid;grid-template-columns:minmax(0,62ch) minmax(15rem,20rem);gap:4rem}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto}
 figcaption{color:var(--muted);font-size:1rem;margin-top:.8rem}
 .lead{max-width:62ch}
 .bio .btn{margin-top:.5rem}
+.bio figure img{border-radius:.9rem}
 
 /* Rows of about equal height. --r is a photo's shape and --w its real width, so small scans are not blown up. */
 .photos{--h:14rem;display:flex;flex-wrap:wrap;align-items:flex-start;gap:1rem}
@@ -123,7 +125,7 @@ footer p{margin:0}
   .hero{grid-template-columns:1fr;gap:2rem;padding-block:2rem 3rem}
   .portrait{order:-1;width:min(15rem,62vw)}
   .split,.bio{grid-template-columns:1fr;gap:2rem}
-  figure{display:grid;grid-template-columns:7rem 1fr;gap:1.2rem;align-items:center}
+  .bio figure{max-width:22rem}
   .plaque-in{padding:1.75rem 1.25rem}
   .yahrzeit{grid-template-columns:1fr;padding:1.4rem 1.25rem}
 }
