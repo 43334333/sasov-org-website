@@ -69,6 +69,8 @@ figcaption{color:var(--muted);font-size:1rem;margin-top:.8rem}
 .lead{max-width:62ch}
 .bio .btn{margin-top:.5rem}
 .bio figure img{border-radius:.9rem}
+.route{margin:0 0 1.25rem}
+.route figcaption{font-size:.9rem;margin-top:.4rem}
 
 /* Rows of about equal height. --r is a photo's shape and --w its real width, so small scans are not blown up. */
 .photos{--h:14rem;display:flex;flex-wrap:wrap;align-items:flex-start;gap:1rem}
