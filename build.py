@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / '_site'
 PHOTO_TYPES = {'.jpg', '.jpeg', '.png', '.webp', '.heic', '.heif', '.tif', '.tiff', '.pdf'}
 IGNORED = {'readme.txt', 'thumbs.db', 'desktop.ini', '.ds_store'}
-ASSETS = ['style.css', 'site.js', 'donate.js', 'config.js']
+ASSETS = ['style.css', 'site.js']
 
 
 def warn(message):

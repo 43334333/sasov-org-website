@@ -8,7 +8,7 @@ Site for the Ohel of the Sasov Rebbe, Rabbi Elazar Rubin. After every push to `m
 - **Stories:** add a text file to `stories/`. See `stories/README.txt`.
 - **Toldos:** edit `content/toldos-he.txt` and `content/toldos-en.txt`. Leave a blank line between paragraphs. For a heading, start a paragraph with `## `.
 - **Biography PDF:** save it as `content/biography-he.pdf` or `content/biography-en.pdf`. A download button appears. If there is only one, both languages offer it.
-- **Everything else:** `index.html`, `stories.html` and `partials/`. Every string appears twice, as `lang="en"` and `lang="he"`. Change both. Some messages are in `site.js` and `donate.js`.
+- **Everything else:** `index.html`, `stories.html` and `partials/`. Every string appears twice, as `lang="en"` and `lang="he"`. Change both. Some messages are in `site.js`.
 
 GitHub refuses files over 100 MB. To preview: `pip install -r requirements.txt`, `python build.py`, then `python -m http.server -d _site`.
 
@@ -17,12 +17,4 @@ GitHub refuses files over 100 MB. To preview: `pip install -r requirements.txt`,
 - The page opens in Hebrew. Link to `?lang=en` for English.
 - **Yahrzeit event:** the `#event` block hides itself after its `data-ends` time. The next 16 Teves date is calculated automatically.
 - **Kvittel:** opens the visitor's own email app, addressed to info@sasov.org. Nothing is stored.
-- **Donations:** Sola (Cardknox) iFields with the Apps Script backend used by notzer.org. The card form appears once the three public values in `config.js` are filled in.
-
-## Turning donations on
-
-1. In the Apps Script project, set the secret keys as Script Properties and register the campaign code `sasov-ohel`.
-2. Put the web app URL, iFields key and Turnstile **site** key in `config.js`. Allow sasov.org and www.sasov.org in the Turnstile widget settings.
-3. Make a sandbox donation, then a small real one, before announcing it.
-
-Secret keys must never be committed here: this repository is public.
+- **Donations:** the donation section embeds the Ohel’s hosted Sola PaymentSITE. Edit the iframe and the direct checkout link in `index.html` when the PaymentSITE address changes.

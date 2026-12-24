@@ -165,57 +165,15 @@
       <span lang="en">Donations go to Vaad Zichron Elazar, which works to honor the Rebbe’s resting place.</span>
       <span lang="he">הנדבות מסורות לוועד זכרון אלעזר, העוסק בהרמת כבוד ציונו הקדוש של רבינו זי״ע.</span>
     </p>
-    <div id="donate-closed" class="plaque"><div class="plaque-in">
-      <p>
-        <span lang="en">Online donations are not open yet. To donate now, please email the Vaad.</span>
-        <span lang="he">לעת עתה אי אפשר לנדב על ידי האתר. הנודב לבו לנדב כעת, יפנה נא אל הוועד באימעיל.</span>
-      </p>
-      <a class="btn" href="mailto:info@sasov.org?subject=Donation%20for%20the%20Ohel"><span lang="en">Email about donating</span><span lang="he">לפנות אל הוועד</span></a>
-    </div></div>
-    <form id="donate-form" class="plaque" hidden><div class="plaque-in fields">
-      <fieldset class="amounts">
-        <legend><span lang="en">Amount</span><span lang="he">סכום הנדבה</span></legend>
-        <label><input type="radio" name="amount" value="18"><span>$18</span></label>
-        <label><input type="radio" name="amount" value="52"><span>$52</span></label>
-        <label><input type="radio" name="amount" value="100"><span>$100</span></label>
-        <label><input type="radio" name="amount" value="180"><span>$180</span></label>
-        <label><input type="radio" name="amount" value="360"><span>$360</span></label>
-      </fieldset>
-      <label for="d-custom"><span lang="en">Other amount in dollars</span><span lang="he">סכום אחר (דאלאר)</span></label>
-      <input id="d-custom" type="number" min="1" step="0.01" inputmode="decimal" dir="ltr">
-      <div class="pair">
-        <div><label for="d-first"><span lang="en">First name</span><span lang="he">שם</span></label><input id="d-first" required autocomplete="given-name" dir="auto"></div>
-        <div><label for="d-last"><span lang="en">Last name</span><span lang="he">שם המשפחה</span></label><input id="d-last" required autocomplete="family-name" dir="auto"></div>
-      </div>
-      <div class="pair">
-        <div><label for="d-email"><span lang="en">Email</span><span lang="he">אימעיל</span></label><input id="d-email" type="email" required autocomplete="email" dir="ltr"></div>
-        <div><label for="d-phone"><span lang="en">Phone (optional)</span><span lang="he">טעלעפאן (רשות)</span></label><input id="d-phone" type="tel" autocomplete="tel" dir="ltr"></div>
-      </div>
-      <div class="pair">
-        <div><label for="d-street"><span lang="en">Billing street</span><span lang="he">כתובת בעל הכרטיס</span></label><input id="d-street" required autocomplete="billing street-address" dir="ltr"></div>
-        <div><label for="d-zip"><span lang="en">Billing ZIP</span><span lang="he"><bdi>ZIP</bdi></span></label><input id="d-zip" required autocomplete="billing postal-code" dir="ltr"></div>
-      </div>
-      <div>
-        <span class="label" aria-hidden="true"><span lang="en">Card number</span><span lang="he">מספר הכרטיס</span></span>
-        <iframe class="ifield" title="Card number" data-ifields-id="card-number" data-ifields-placeholder="Card number"></iframe>
-        <input data-ifields-id="card-number-token" name="xCardNum" type="hidden">
-      </div>
-      <div class="pair">
-        <div><label for="d-exp"><span lang="en">Expiration (MMYY)</span><span lang="he">זמן הכרטיס <bdi>(MMYY)</bdi></span></label><input id="d-exp" required inputmode="numeric" maxlength="4" pattern="(0[1-9]|1[0-2])[0-9]{2}" autocomplete="cc-exp" dir="ltr"></div>
-        <div>
-          <span class="label" aria-hidden="true">CVV</span>
-          <iframe class="ifield" title="CVV" data-ifields-id="cvv" data-ifields-placeholder="CVV"></iframe>
-          <input data-ifields-id="cvv-token" name="xCVV" type="hidden">
-        </div>
-      </div>
-      <label data-ifields-id="card-data-error" class="error"></label>
-      <div id="d-turnstile"></div>
-      <button class="btn" type="submit" id="d-submit"><span lang="en">Donate</span><span lang="he">לנדב</span></button>
-      <p id="d-status" role="status"></p>
-    </div></form>
+    <p>
+      <a class="btn ghost" href="https://secure.cardknox.com/ohelzichronelozorsasov" target="_blank" rel="noopener">
+        <span lang="en">Open donation form in a new tab</span><span lang="he">לפתוח את טופס הנדבה בחלון נפרד</span>
+      </a>
+    </p>
+    <iframe class="donation-checkout" src="https://secure.cardknox.com/ohelzichronelozorsasov" title="טופס נדבה · Donation form"
+            loading="lazy" allow="payment"></iframe>
   </section>
 </main>
 <!-- build:footer -->
-<script src="donate.js"></script>
 </body>
 </html>

@@ -96,25 +96,14 @@ article h2{font-size:1.6rem;margin-bottom:.3rem}
 time{display:block;color:var(--muted);margin-bottom:1rem}
 
 .fields{display:grid;gap:.5rem}
-form.plaque,#donate-closed{max-width:44rem}
+form.plaque{max-width:44rem}
+.donation-checkout{display:block;width:100%;max-width:52rem;height:64rem;height:clamp(42rem,85dvh,64rem);border:0;background:#fff}
 label,.label,legend{font-weight:600;margin-top:.7rem;display:block}
 label small{display:block;font-size:1rem;font-weight:400;color:var(--muted)}
-input:not([type=radio]):not([type=hidden]),textarea,.ifield{width:100%;font:400 1.0625rem/1.4 var(--font);color:var(--bone);background:var(--ground);border:1px solid var(--copper-deep);padding:.7rem .8rem}
-.ifield{display:block;height:3.1rem;padding:0}
+input:not([type=radio]):not([type=hidden]),textarea{width:100%;font:400 1.0625rem/1.4 var(--font);color:var(--bone);background:var(--ground);border:1px solid var(--copper-deep);padding:.7rem .8rem}
 textarea{resize:vertical}
 .fields>.btn{justify-self:start;margin-top:1rem}
 #k-after{margin-top:1rem}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.amounts{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.6rem}
-.amounts legend{margin-bottom:.5rem}
-.amounts label{margin:0;position:relative}
-.amounts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.amounts label>span{display:block;border:1px solid var(--copper-deep);padding:.6rem 1.1rem}
-.amounts input:checked+span{background:var(--copper);color:var(--ground)}
-.amounts input:focus-visible+span{outline:3px solid var(--bone);outline-offset:2px}
-.error{color:#ffb4a0}
-#d-status:empty,.error:empty{display:none}
-
 footer{text-align:center;border-top:1px solid var(--copper-deep);padding:2rem 1.25rem;color:var(--muted)}
 footer p{margin:0}
 
@@ -131,5 +120,4 @@ footer p{margin:0}
   .plaque-in{padding:1.75rem 1.25rem}
   .yahrzeit{grid-template-columns:1fr;padding:1.4rem 1.25rem}
 }
-@media (max-width:420px){.pair{grid-template-columns:1fr;gap:.5rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
